@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LANTERN LINE — Tow the Last Light Over the Drowned Meridian</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #04101f; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center;
+         font-family: "Segoe UI", system-ui, -apple-system, sans-serif; }
+  #wrap { position: relative; width: min(100vw, 160vh); aspect-ratio: 8 / 5; }
+  canvas { width: 100%; height: 100%; display: block; background: #06121f;
+           box-shadow: 0 0 80px rgba(255,160,60,0.18); }
+  #help { position: absolute; left: 50%; bottom: 6px; transform: translateX(-50%);
+          color: rgba(207,228,247,0.75); font-size: 13px; letter-spacing: 0.04em;
+          text-shadow: 0 1px 4px #000; pointer-events: none; white-space: nowrap; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <div id="help">Hangar: ↑↓ + ENTER fly · R refit · TAB plane · P buy plane &nbsp;|&nbsp;
+    Flight: WASD / arrows steer · SHIFT throttle · SPACE relight / deliver · mouse steers, click acts</div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
